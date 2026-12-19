@@ -9,7 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- CI uses Bun 1.4.4 (was 1.4.2).
+- CI uses Bun 1.5.0 and its built-in linter and formatter instead of Biome.
+- Type-check with stable TypeScript 7.1.2 (`tsc`) instead of the native preview.
+- Refresh the development dependencies, including Pi 1.10.0 and Vitest 5.1.2. The extension entry point and peer ranges are unchanged.
 
 ## [0.1.1] - 2026-09-24
 
