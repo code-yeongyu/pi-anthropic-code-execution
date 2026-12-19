@@ -42,14 +42,18 @@ After installation, restart pi or run `/reload` inside an interactive session.
 
 ## Development
 
+Use Bun 1.5.0 and Node.js 22.x (at least 22.19.0) or 24.x to match CI.
+
 ```bash
-bun install
+bun install --frozen-lockfile
 bun run check
 bun run test
 pi -e ./src/index.ts
 ```
 
-The test suite uses vitest. TypeScript is strict, Node-only, and uses ESM imports with `.js` suffixes. Development uses Bun ≥1.4.2.
+`check` runs strict TypeScript 7.1.2, Bun's built-in lint and format checks, and lint regression fixtures. Run `bun run lint:fix` to apply fixes. The Vitest extension tests also run with `npm test` without Bun.
+
+The extension targets Node.js and uses ESM imports with `.js` suffixes.
 
 ## Origin
 
