@@ -6,7 +6,7 @@ Anthropic native code execution extension for the pi coding agent.
 
 - `npm install` - install dependencies
 - `npm test` - run vitest tests
-- `npm run typecheck` - run tsgo with strict TypeScript settings
+- `npm run typecheck` - run tsc with strict TypeScript settings
 - `npm run check` - run typecheck and Biome
 
 ## Conventions
